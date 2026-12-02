@@ -1,0 +1,23 @@
+name: Rule feedback
+description: A rule fires when it shouldn't, misses something, or is weighted wrong.
+labels: [rules]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Which rule
+      description: Its title as shown in "how we grade", or its id.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong with it
+      description: Include the line of the resume it fired on, with personal details changed.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A DOI or link to a study, if you have one. Weights only change with evidence.
